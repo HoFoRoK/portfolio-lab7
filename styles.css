@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.6 system-ui, sans-serif;
+  color: #242135;
+  background: #f3eff8;
+}
+
+body { margin: 0; }
+
+main {
+  width: min(44rem, calc(100% - 2rem));
+  margin: clamp(2rem, 8vw, 6rem) auto;
+}
+
+header, section {
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+}
+
+header { background: #33234f; color: #fff; }
+section { background: #fff; }
+.profile { color: #dfcdf6; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.05; }
+h1, h2 { margin: 0; }
+ul { padding-left: 1.25rem; }
+li + li { margin-top: .5rem; }
