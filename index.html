@@ -3,27 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Учебное портфолио</title>
+  <meta name="description" content="Портфолио UX/UI-дизайнера. Учебный проект «Поле» и навыки проектирования интерфейсов.">
+  <title>Портфолио UX/UI-дизайнера</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <header>
-      <p class="profile">Информационные технологии и дизайн</p>
-      <h1>Учебное портфолио</h1>
-      <p>Проектирую интерфейсы и собираю простые адаптивные веб-страницы.</p>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#intro">HoFoRoK</a>
+    <nav aria-label="Разделы портфолио">
+      <a href="#skills">Навыки</a>
+      <a href="#project">Проект</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="intro">
+    <header class="intro">
+      <h1>UX/UI-дизайн</h1>
+      <p>Проектирую цифровые интерфейсы и собираю прототипы в Figma.</p>
     </header>
-    <section aria-labelledby="skills">
-      <h2 id="skills">Навыки</h2>
-      <ul>
-        <li><strong>Figma.</strong> Прототипирование экранных форм.</li>
-        <li><strong>HTML и CSS.</strong> Семантическая разметка и адаптивная вёрстка.</li>
-        <li><strong>Дизайн интерфейсов.</strong> Подбор типографики и организация информации на экране.</li>
-      </ul>
+
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навыки</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>UX-дизайн</h3>
+          <p>Пользовательские сценарии, структура экранов и навигация.</p>
+        </article>
+        <article class="card">
+          <h3>UI-дизайн</h3>
+          <p>Композиция, типографика и визуальная иерархия.</p>
+        </article>
+        <article class="card">
+          <h3>Прототипирование</h3>
+          <p>Макеты экранов и интерактивные прототипы в Figma.</p>
+        </article>
+      </div>
     </section>
-    <section aria-labelledby="project">
-      <h2 id="project">Учебный проект</h2>
-      <p>Экранные формы платформы «Таланты университета».</p>
+
+    <section class="project" id="project" aria-labelledby="project-title">
+      <div class="project-meta">
+        <span>Учебный проект</span>
+        <span>В разработке</span>
+      </div>
+      <div class="project-body">
+        <h2 id="project-title">«Поле»</h2>
+        <p>Разрабатываю интерфейс социальной сети для университета.</p>
+      </div>
     </section>
   </main>
 </body>
